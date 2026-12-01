@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#070d1a">
+<title>Bolivia Manager · Edición Santa Cruz</title>
+<meta name="apple-mobile-web-app-title" content="Bolivia Manager">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="start" class="hidden"></div>
+<div id="app" class="hidden">
+  <nav id="side"></nav>
+  <div id="main">
+    <header id="top"></header>
+    <main id="view"></main>
+  </div>
+  <nav id="bnav"></nav>
+</div>
+<div id="modal" class="hidden"><div class="box"></div></div>
+<div id="match" class="hidden"></div>
+<div id="toast" class="hidden"></div>
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/match.js"></script>
+<script src="js/gfx.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/ui.js"></script>
+<script>if('serviceWorker' in navigator&&location.protocol.startsWith('http')&&location.hostname!=='localhost'){navigator.serviceWorker.register('sw.js').catch(()=>{});}</script>
+</body>
+</html>
